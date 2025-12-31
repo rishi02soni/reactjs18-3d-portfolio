@@ -46,5 +46,6 @@ const App = () => {
   );
 };
 
+// Portfolio updated on 31 Dec
 
 export default App;
